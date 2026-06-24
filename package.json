@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://arturoenriquez.github.io/On-a-Date/",
+  "homepage": "https://arturoenqz.github.io/Go-on-a-Date/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

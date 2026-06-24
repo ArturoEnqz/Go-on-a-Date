@@ -64,7 +64,7 @@ export function ConfirmationStep({ plan }: ConfirmationStepProps) {
 
       {status === 'sent' && (
         <p className="confirmation__feedback confirmation__feedback--success">
-          ¡Listo! Ya le avisé a tu novio por WhatsApp 💬
+          ¡Listo, miaumorcita! Ya tengo los detalles de nuestra cita. ¡Nos vemos pronto! 💕
         </p>
       )}
 
@@ -85,7 +85,7 @@ export function ConfirmationStep({ plan }: ConfirmationStepProps) {
           </button>
         ) : status === 'sending' ? (
           <button type="button" className="btn btn--gold" disabled>
-            Enviando…
+            Un momentito…
           </button>
         ) : null}
       </div>

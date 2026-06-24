@@ -13,8 +13,9 @@ Para que al presionar **Confirmar** te llegue el mensaje a tu WhatsApp **sin que
 
 3. En unos segundos recibirás una respuesta con tu **APIKEY** (un número como `1234567`).
 
-4. Abre el archivo `.env` en la raíz del proyecto y pega tu key:
+4. Abre el archivo `.env` y pega tu key (el teléfono debe ser el mismo que te confirmó el bot, con el `1` después del `52`):
    ```env
+   VITE_CALLMEBOT_PHONE=+5214774143785
    VITE_CALLMEBOT_API_KEY=1234567
    ```
 
